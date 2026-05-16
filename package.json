@@ -1,0 +1,36 @@
+{
+  "name": "icu-alarm-priority-filter",
+  "version": "1.0.0",
+  "description": "ICU报警优先级过滤工具 - 帮助护士快速识别高危监护仪报警",
+  "main": "src/cli/alarm_cli.js",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint src/ tests/",
+    "start": "node src/cli/alarm_cli.js",
+    "serve": "node src/web/websocket_server.js"
+  },
+  "keywords": [
+    "icu",
+    "alarm",
+    "priority",
+    "filter",
+    "medical"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.57.0"
+  },
+  "jest": {
+    "testMatch": [
+      "**/tests/**/*.js"
+    ],
+    "testPathIgnorePatterns": [
+      "\\\\node_modules\\\\"
+    ]
+  }
+}
